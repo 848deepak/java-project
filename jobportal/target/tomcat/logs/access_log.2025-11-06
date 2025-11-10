@@ -1,0 +1,4 @@
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:10:43:22 +0530] "GET /jobportal/seed-db HTTP/1.1" 200 89 http-bio-8080-exec-1 2917
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:10:43:22 +0530] "GET /jobportal/seed-db HTTP/1.1" 200 89 http-bio-8080-exec-4 232
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:10:43:39 +0530] "GET /jobportal/applicant_dashboard.jsp HTTP/1.1" 302 - http-bio-8080-exec-6 2919
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:10:43:39 +0530] "GET /jobportal/login.jsp HTTP/1.1" 200 1008 http-bio-8080-exec-8 207
